@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integrity Awareness Workshop – Agenda</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8fafc;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            padding: 40px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e8f4ff;
+        }
+        
+        h1 {
+            color: #1a3a8f;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #2c5aa0;
+            font-size: 1.8rem;
+            font-weight: 300;
+            margin-bottom: 20px;
+        }
+        
+        .workshop-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .info-item {
+            background: #e8f4ff;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #1a3a8f;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .agenda-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .agenda-item {
+            display: flex;
+            padding: 20px;
+            background: #f9fbfe;
+            border-radius: 8px;
+            border-left: 4px solid #2c5aa0;
+            transition: transform 0.2s;
+        }
+        
+        .agenda-item:hover {
+            transform: translateX(5px);
+            background: #f0f7ff;
+        }
+        
+        .time {
+            min-width: 150px;
+            font-weight: 600;
+            color: #1a3a8f;
+            font-size: 1.1rem;
+        }
+        
+        .session {
+            flex: 1;
+        }
+        
+        .session-title {
+            font-weight: 600;
+            color: #333;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        
+        .session-desc {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        .duration-badge {
+            display: inline-block;
+            background: #e8f4ff;
+            color: #1a3a8f;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            margin-top: 8px;
+            font-weight: 500;
+        }
+        
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #777;
+            font-size: 0.9rem;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.5rem;
+            }
+            
+            .agenda-item {
+                flex-direction: column;
+            }
+            
+            .time {
+                min-width: auto;
+                margin-bottom: 8px;
+                padding-bottom: 8px;
+                border-bottom: 1px dashed #ddd;
+            }
+            
+            .workshop-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+        }
+        
+        .session-icon {
+            display: inline-block;
+            width: 24px;
+            margin-right: 8px;
+            color: #2c5aa0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Integrity Awareness Workshop</h1>
+            <div class="subtitle">– Agenda –</div>
+            <div class="workshop-info">
+                <div class="info-item">⏱️ 1:00 PM - 2:30 PM</div>
+                <div class="info-item">📅 Total: 90 Minutes</div>
+                <div class="info-item">👥 Interactive Format</div>
+            </div>
+        </header>
+        
+        <main>
+            <div class="agenda-list">
+                <!-- Session 1 -->
+                <div class="agenda-item">
+                    <div class="time">1:00 – 1:10 PM</div>
+                    <div class="session">
+                        <div class="session-title">
+                            <span class="session-icon">📋</span> Welcoming to the workshop
+                        </div>
+                        <div class="session-desc">
+                            Participants arrive, and receive workshop materials. Brief welcome and orientation.
+                        </div>
+                        <span class="duration-badge">10 minutes</span>
+                    </div>
+                </div>
+                
+                <!-- Session 2 -->
+                <div class="agenda-item">
+                    <div class="time">1:10 – 1:30 PM</div>
+                    <div class="session">
+                        <div class="session-title">
+                            <span class="session-icon">🎯</span> Opening Session: Introduction to Integrity and Dignity
+                        </div>
+                        <div class="session-desc">
+                            Exploring core concepts of integrity, dignity, and ethical behavior in academic and professional life.
+                        </div>
+                        <span class="duration-badge">20 minutes</span>
+                    </div>
+                </div>
+                
+                <!-- Session 3 -->
+                <div class="agenda-item">
+                    <div class="time">1:30 – 2:00 PM</div>
+                    <div class="session">
+                        <div class="session-title">
+                            <span class="session-icon">🤝</span> Real-Life Ethical Scenarios (Group Activity)
+                        </div>
+                        <div class="session-desc">
+                            Interactive group activity analyzing and discussing real-life ethical dilemmas in academic and professional settings.
+                        </div>
+                        <span class="duration-badge">30 minutes</span>
+                    </div>
+                </div>
+                
+                <!-- Session 4 -->
+                <div class="agenda-item">
+                    <div class="time">2:00 – 2:15 PM</div>
+                    <div class="session">
+                        <div class="session-title">
+                            <span class="session-icon">💬</span> Group Discussion: "What Would You Do?"
+                        </div>
+                        <div class="session-desc">
+                            Facilitated discussion where groups share perspectives on ethical scenarios and explore different approaches.
+                        </div>
+                        <span class="duration-badge">15 minutes</span>
+                    </div>
+                </div>
+                
+                <!-- Session 5 -->
+                <div class="agenda-item">
+                    <div class="time">2:15 – 2:25 PM</div>
+                    <div class="session">
+                        <div class="session-title">
+                            <span class="session-icon">✨</span> Reflection Activity & Integrity Pledge
+                        </div>
+                        <div class="session-desc">
+                            Participants reflect on personal values and commit to an integrity pledge. Individual reflection time.
+                        </div>
+                        <span class="duration-badge">10 minutes</span>
+                    </div>
+                </div>
+                
+                <!-- Session 6 -->
+                <div class="agenda-item">
+                    <div class="time">2:25 – 2:30 PM</div>
+                    <div class="session">
+                        <div class="session-title">
+                            <span class="session-icon">🏁</span> Feedback, Q&A, and Closing Remarks
+                        </div>
+                        <div class="session-desc">
+                            Open floor for questions, feedback, and shared reflections. Final summary and closing remarks.
+                        </div>
+                        <span class="duration-badge">5 minutes</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Integrity Awareness Workshop – Promoting ethical decision-making in academic and professional environments</p>
+            <p style="margin-top: 10px;">© 2023 Integrity Awareness Workshop</p>
+        </footer>
+    </div>
+</body>
+</html>
